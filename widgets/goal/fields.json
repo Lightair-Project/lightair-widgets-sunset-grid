@@ -1,0 +1,101 @@
+{
+ "title": {
+  "type": "text",
+  "label": "Title",
+  "value": "Night drive: followers",
+  "group": "Goal"
+ },
+ "counts": {
+  "type": "dropdown",
+  "label": "Counts",
+  "value": "follow",
+  "options": {
+   "follow": "Follows",
+   "sub": "Subs",
+   "paid": "Donations (money)",
+   "cheer": "Cheers (bits)"
+  },
+  "group": "Goal"
+ },
+ "target": {
+  "type": "number",
+  "label": "Target",
+  "value": 200,
+  "min": 1,
+  "group": "Goal"
+ },
+ "startAt": {
+  "type": "number",
+  "label": "Already have",
+  "value": 0,
+  "min": 0,
+  "group": "Goal"
+ },
+ "countTests": {
+  "type": "checkbox",
+  "label": "Count test events",
+  "value": false,
+  "group": "Goal"
+ },
+ "reset": {
+  "type": "button",
+  "label": "Start counting again",
+  "group": "Goal"
+ },
+ "palette": {
+  "type": "dropdown",
+  "label": "Palette",
+  "value": "dusk",
+  "options": {
+   "dusk": "Dusk",
+   "neon": "Neon",
+   "ember": "Ember"
+  },
+  "group": "Look"
+ },
+ "accent": {
+  "type": "colorpicker",
+  "label": "Accent (magenta)",
+  "value": "#FF3DA8",
+  "group": "Look"
+ },
+ "sunColor": {
+  "type": "colorpicker",
+  "label": "Sun colour",
+  "value": "#FF9A3C",
+  "group": "Look"
+ },
+ "textSize": {
+  "type": "slider",
+  "label": "Text size",
+  "value": 100,
+  "min": 80,
+  "max": 130,
+  "step": 5,
+  "group": "Look"
+ },
+ "plateOpacity": {
+  "type": "slider",
+  "label": "Plate opacity",
+  "value": 90,
+  "min": 40,
+  "max": 100,
+  "step": 1,
+  "group": "Look"
+ },
+ "glow": {
+  "type": "slider",
+  "label": "Glow",
+  "value": 14,
+  "min": 0,
+  "max": 30,
+  "step": 1,
+  "group": "Look"
+ },
+ "reduceMotion": {
+  "type": "checkbox",
+  "label": "Reduce motion",
+  "value": false,
+  "group": "Look"
+ }
+}

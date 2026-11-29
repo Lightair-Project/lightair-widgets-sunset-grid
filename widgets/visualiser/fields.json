@@ -1,0 +1,76 @@
+{
+ "gain": {
+  "type": "slider",
+  "label": "Sensitivity",
+  "value": 1,
+  "min": 0.3,
+  "max": 3,
+  "step": 0.1,
+  "group": "Visualiser"
+ },
+ "gridSpeed": {
+  "type": "slider",
+  "label": "Grid speed (0: still)",
+  "value": 1,
+  "min": 0,
+  "max": 3,
+  "step": 0.25,
+  "group": "Visualiser"
+ },
+ "palette": {
+  "type": "dropdown",
+  "label": "Palette",
+  "value": "dusk",
+  "options": {
+   "dusk": "Dusk",
+   "neon": "Neon",
+   "ember": "Ember"
+  },
+  "group": "Look"
+ },
+ "accent": {
+  "type": "colorpicker",
+  "label": "Accent (magenta)",
+  "value": "#FF3DA8",
+  "group": "Look"
+ },
+ "sunColor": {
+  "type": "colorpicker",
+  "label": "Sun colour",
+  "value": "#FF9A3C",
+  "group": "Look"
+ },
+ "textSize": {
+  "type": "slider",
+  "label": "Text size",
+  "value": 100,
+  "min": 80,
+  "max": 130,
+  "step": 5,
+  "group": "Look"
+ },
+ "plateOpacity": {
+  "type": "slider",
+  "label": "Plate opacity",
+  "value": 90,
+  "min": 40,
+  "max": 100,
+  "step": 1,
+  "group": "Look"
+ },
+ "glow": {
+  "type": "slider",
+  "label": "Glow",
+  "value": 14,
+  "min": 0,
+  "max": 30,
+  "step": 1,
+  "group": "Look"
+ },
+ "reduceMotion": {
+  "type": "checkbox",
+  "label": "Reduce motion",
+  "value": false,
+  "group": "Look"
+ }
+}

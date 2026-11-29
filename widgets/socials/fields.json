@@ -1,0 +1,78 @@
+{
+ "handles": {
+  "type": "textfield",
+  "label": "Handles (one per line)",
+  "value": "@nightowl_plays\nnightowl.plays\nnightowl.live\n@nightowl",
+  "group": "Socials"
+ },
+ "label": {
+  "type": "text",
+  "label": "Label",
+  "value": "Find me",
+  "group": "Socials"
+ },
+ "seconds": {
+  "type": "number",
+  "label": "Seconds each",
+  "value": 8,
+  "min": 3,
+  "max": 60,
+  "group": "Socials"
+ },
+ "palette": {
+  "type": "dropdown",
+  "label": "Palette",
+  "value": "dusk",
+  "options": {
+   "dusk": "Dusk",
+   "neon": "Neon",
+   "ember": "Ember"
+  },
+  "group": "Look"
+ },
+ "accent": {
+  "type": "colorpicker",
+  "label": "Accent (magenta)",
+  "value": "#FF3DA8",
+  "group": "Look"
+ },
+ "sunColor": {
+  "type": "colorpicker",
+  "label": "Sun colour",
+  "value": "#FF9A3C",
+  "group": "Look"
+ },
+ "textSize": {
+  "type": "slider",
+  "label": "Text size",
+  "value": 100,
+  "min": 80,
+  "max": 130,
+  "step": 5,
+  "group": "Look"
+ },
+ "plateOpacity": {
+  "type": "slider",
+  "label": "Plate opacity",
+  "value": 90,
+  "min": 40,
+  "max": 100,
+  "step": 1,
+  "group": "Look"
+ },
+ "glow": {
+  "type": "slider",
+  "label": "Glow",
+  "value": 14,
+  "min": 0,
+  "max": 30,
+  "step": 1,
+  "group": "Look"
+ },
+ "reduceMotion": {
+  "type": "checkbox",
+  "label": "Reduce motion",
+  "value": false,
+  "group": "Look"
+ }
+}

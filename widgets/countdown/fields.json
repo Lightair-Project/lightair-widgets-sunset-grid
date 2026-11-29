@@ -1,0 +1,109 @@
+{
+ "title": {
+  "type": "text",
+  "label": "Title",
+  "value": "Starting in",
+  "group": "Countdown"
+ },
+ "mode": {
+  "type": "dropdown",
+  "label": "Counts down",
+  "value": "length",
+  "options": {
+   "length": "For a length of time",
+   "until": "Until a time of day"
+  },
+  "group": "Countdown"
+ },
+ "minutes": {
+  "type": "number",
+  "label": "Minutes",
+  "value": 10,
+  "min": 1,
+  "max": 600,
+  "group": "Countdown"
+ },
+ "until": {
+  "type": "text",
+  "label": "Until (24-hour time, e.g. 20:00)",
+  "value": "20:00",
+  "group": "Countdown"
+ },
+ "doneText": {
+  "type": "text",
+  "label": "When it ends",
+  "value": "Starting now",
+  "group": "Countdown"
+ },
+ "start": {
+  "type": "button",
+  "label": "Start",
+  "group": "Countdown"
+ },
+ "pause": {
+  "type": "button",
+  "label": "Pause",
+  "group": "Countdown"
+ },
+ "reset": {
+  "type": "button",
+  "label": "Reset",
+  "group": "Countdown"
+ },
+ "palette": {
+  "type": "dropdown",
+  "label": "Palette",
+  "value": "dusk",
+  "options": {
+   "dusk": "Dusk",
+   "neon": "Neon",
+   "ember": "Ember"
+  },
+  "group": "Look"
+ },
+ "accent": {
+  "type": "colorpicker",
+  "label": "Accent (magenta)",
+  "value": "#FF3DA8",
+  "group": "Look"
+ },
+ "sunColor": {
+  "type": "colorpicker",
+  "label": "Sun colour",
+  "value": "#FF9A3C",
+  "group": "Look"
+ },
+ "textSize": {
+  "type": "slider",
+  "label": "Text size",
+  "value": 100,
+  "min": 80,
+  "max": 130,
+  "step": 5,
+  "group": "Look"
+ },
+ "plateOpacity": {
+  "type": "slider",
+  "label": "Plate opacity",
+  "value": 90,
+  "min": 40,
+  "max": 100,
+  "step": 1,
+  "group": "Look"
+ },
+ "glow": {
+  "type": "slider",
+  "label": "Glow",
+  "value": 14,
+  "min": 0,
+  "max": 30,
+  "step": 1,
+  "group": "Look"
+ },
+ "reduceMotion": {
+  "type": "checkbox",
+  "label": "Reduce motion",
+  "value": false,
+  "group": "Look"
+ }
+}

@@ -1,0 +1,105 @@
+{
+ "maxMessages": {
+  "type": "slider",
+  "label": "Messages shown",
+  "value": 6,
+  "min": 1,
+  "max": 12,
+  "step": 1,
+  "group": "Chat"
+ },
+ "lifetime": {
+  "type": "number",
+  "label": "Hide after (seconds, 0: never)",
+  "value": 0,
+  "min": 0,
+  "max": 600,
+  "group": "Chat"
+ },
+ "hideCommands": {
+  "type": "checkbox",
+  "label": "Hide commands (!…)",
+  "value": true,
+  "group": "Chat"
+ },
+ "hideUsers": {
+  "type": "text",
+  "label": "Hide these names (bots)",
+  "value": "",
+  "group": "Chat"
+ },
+ "showBadges": {
+  "type": "checkbox",
+  "label": "Role badges",
+  "value": true,
+  "group": "Chat"
+ },
+ "showPlatform": {
+  "type": "checkbox",
+  "label": "Platform icons",
+  "value": true,
+  "group": "Chat"
+ },
+ "ownColours": {
+  "type": "checkbox",
+  "label": "Viewers' own name colours",
+  "value": false,
+  "group": "Chat"
+ },
+ "palette": {
+  "type": "dropdown",
+  "label": "Palette",
+  "value": "dusk",
+  "options": {
+   "dusk": "Dusk",
+   "neon": "Neon",
+   "ember": "Ember"
+  },
+  "group": "Look"
+ },
+ "accent": {
+  "type": "colorpicker",
+  "label": "Accent (magenta)",
+  "value": "#FF3DA8",
+  "group": "Look"
+ },
+ "sunColor": {
+  "type": "colorpicker",
+  "label": "Sun colour",
+  "value": "#FF9A3C",
+  "group": "Look"
+ },
+ "textSize": {
+  "type": "slider",
+  "label": "Text size",
+  "value": 100,
+  "min": 80,
+  "max": 130,
+  "step": 5,
+  "group": "Look"
+ },
+ "plateOpacity": {
+  "type": "slider",
+  "label": "Plate opacity",
+  "value": 90,
+  "min": 40,
+  "max": 100,
+  "step": 1,
+  "group": "Look"
+ },
+ "glow": {
+  "type": "slider",
+  "label": "Glow",
+  "value": 14,
+  "min": 0,
+  "max": 30,
+  "step": 1,
+  "group": "Look"
+ },
+ "reduceMotion": {
+  "type": "checkbox",
+  "label": "Reduce motion",
+  "value": false,
+  "group": "Look"
+ }
+}
